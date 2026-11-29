@@ -23,7 +23,7 @@ role:          Software Engineer · AI / ML
 education:     MSc Computer Science (Intelligent Systems), Trinity College Dublin — 2026 graduate
 learning_now:  Agentic AI · RAG systems · LLM-focused projects
 curious_about: how minds work, artificial and human
-talk_to_me_about: neuroscience · cars · films
+talk_to_me_about: neuroscience · cars · sky diving · cinema
 based_in:      Dublin, Ireland
 status:        open to software engineering, AI / ML and analyst roles in Dublin — available to start now
 ```
