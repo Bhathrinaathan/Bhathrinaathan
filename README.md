@@ -9,6 +9,7 @@
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-1a1a19?style=for-the-badge&logo=githubpages&logoColor=f0a055)](https://bhathrinaathan.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/bhathrinaathan)
+[![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=000)](https://huggingface.co/bhathri)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bhathrinaathan@gmail.com)
 
 </div>
@@ -35,7 +36,7 @@ I build things end to end, from data pipelines and models to the Java and React 
 
 | Project | What it is | Result |
 |---|---|---|
-| [Knowledge-Graph-Augmented Retrieval for Supply-Chain Event Impact Identification](https://github.com/Bhathrinaathan/supply-chain-kg-rag) | MSc dissertation: 149-firm knowledge graph, hybrid KG retrieval, RAFT on Llama 3.1 8B | Hop-1 effect +1.44 pp, one-sided p = 0.016 |
+| [Knowledge-Graph-Augmented Retrieval for Supply-Chain Event Impact Identification](https://github.com/Bhathrinaathan/supply-chain-kg-rag) · [▶ Demo](https://supply-chain-rag-demo.streamlit.app) · [🤗 Model](https://huggingface.co/bhathri/raft-supply-chain-llama3) | MSc dissertation: 149-firm knowledge graph, hybrid KG retrieval, RAFT on Llama 3.1 8B | Hop-1 effect +1.44 pp, one-sided p = 0.016 |
 | [MathGPT & BooleanGPT — Small GPT Transformers in PyTorch](https://github.com/Bhathrinaathan/mathgpt-booleangpt) | Small decoder-only GPTs in PyTorch for arithmetic and Boolean logic | 78.2 % / 98 % exact match |
 | [Temporal Signals of Deception — Fake News NLP](https://github.com/sneha-meto/Temporality) | Fake-news detection from tense and temporal structure only (group project) | 0.89 AUC, no word content |
 | [Game-Playing Agents — Minimax & Reinforcement Learning](https://github.com/Bhathrinaathan/game-playing-agents) | Minimax, alpha-beta, Q-Learning and Double DQN in a 20,000-game tournament | 27× pruning speed-up |
