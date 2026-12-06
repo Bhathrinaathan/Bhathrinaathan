@@ -22,13 +22,13 @@
 role:          Software Engineer · AI / ML
 education:     MSc Computer Science (Intelligent Systems), Trinity College Dublin — 2026 graduate
 learning_now:  Agentic AI · RAG systems · LLM-focused projects
-curious_about: how minds work, artificial and human
+curious_about: intelligence, in silicon and in neurons
 talk_to_me_about: neuroscience · cars · sky diving · cinema
 based_in:      Dublin, Ireland
 status:        open to software engineering, AI / ML and analyst roles in Dublin — available to start now
 ```
 
-I build things end to end, from data pipelines and models to the Java and React applications they ship in. My MSc work covered small GPT transformers in PyTorch, NLP, reinforcement-learning agents, knowledge graphs and an LLM-assisted disaster-response platform; before that I spent 14 months as a web developer intern at gCurv Technologies. Outside code I read neuroscience, which is where the curiosity about minds comes from; I'm also happy to talk cars and films.
+I build things end to end, from data pipelines and models to the Java and React applications they ship in. My MSc work covered small GPT transformers in PyTorch, NLP, reinforcement-learning agents, knowledge graphs and an LLM-assisted disaster-response platform; before that I spent 14 months as a web developer intern at gCurv Technologies. Outside code I read neuroscience, where the questions about learning and memory rhyme with the ones I hit in my own models. Also happy to talk cars, sky diving and cinema.
 
 ---
 
